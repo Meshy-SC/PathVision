@@ -1,20 +1,26 @@
-# PathVision Support — Android XR
+# PathVision Support — Android
 
-PathVision is a path-drawing puzzle game for Android XR devices, published by Meshy on Google Play.
+PathVision is a path-drawing puzzle game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
+
+## Supported devices
+
+Android phones and tablets running Android 12L or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
 ## Playing
 
-PathVision opens as a window in your space. Point at a shape with your hand (or look at it, or use a controller), pinch and drag.
+On a phone or tablet, PathVision fills the screen and turns with the device, in portrait or landscape. Touch a shape and drag. Swipe in from the edge of the screen only to show the system bars.
+
+On a headset, PathVision opens as a window in your space. Point at a shape with your hand (or look at it, or use a controller), pinch and drag.
 
 - **The goal:** join every pair of matching shapes. A level is solved when every pair is joined.
-- **Draw:** pinch a shape and drag to its twin. Paths run along the grid, horizontally and vertically, never diagonally. Drag back over your path to shorten it; start from a shape again, or from any point of its path, to redraw it.
+- **Draw:** drag (on a headset, pinch and drag) from a shape to its twin. Paths run along the grid, horizontally and vertically, never diagonally. Drag back over your path to shorten it; start from a shape again, or from any point of its path, to redraw it.
 - **No crossing:** two paths can never share a square, and a path cannot pass over another pair's shape.
 - **Stars and score:** every level has a proven shortest total route. Matching its length earns three stars (10 points), finishing within 15 % of it two stars (7 points), otherwise one star (5 points). The Length gauge shows your route against the shortest one. Your best result on each level counts.
 - **Undo** takes back your last change; **Restart** clears the board. There is no timer and there are no lives, and redrawing costs nothing.
-- **Stuck?** The lightbulb draws the shortest solution, one pair at a time, then clears the board so you can draw it yourself. The first time on a level it uses one solution credit; replays of that level are free. Watching it earns no stars. Pinch the lightbulb again while it plays to pause it.
+- **Stuck?** The lightbulb draws the shortest solution, one pair at a time, then clears the board so you can draw it yourself. The first time on a level it uses one solution credit; replays of that level are free. Watching it earns no stars. Tap the lightbulb again while it plays to pause it.
 - A short guided tutorial runs the first time you open the game; **How to Play → Replay Tutorial** runs it again.
-- **Back** closes a window, then leaves the level.
+- **Back** (on a phone, the back gesture) closes a window, then leaves the level.
 
 ## Worlds
 
@@ -37,7 +43,7 @@ PathVision opens as a window in your space. Point at a shape with your hand (or 
 
 ## Privacy
 
-See the [PathVision privacy policy for Android XR](PRIVACY_POLICY_ANDROID_XR.md).
+See the [PathVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
 
 ---
 
