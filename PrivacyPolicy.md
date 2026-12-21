@@ -55,7 +55,7 @@ You can delete all locally stored progress at any time from **Settings → Reset
 
 PathVision offers optional one-time purchases:
 
-- **World unlocks** — unlock all levels in a paid world (the first two worlds are free in full, and level 1 of every other world is free to try).
+- **World unlocks** — unlock the rest of a world (the first 10 levels of the Iron world, and level 1 of every other world, are free to try).
 - **All-worlds bundle** — unlock every paid world at once.
 - **Solution credit packs** — consumable credits that reveal a level's solution.
 

@@ -41,7 +41,7 @@ A: PathVision uses iCloud to sync your progress automatically. Make sure you are
 A: Your progress is stored in iCloud. If you reinstall the app on a device signed in to the same Apple Account, your progress should restore automatically. Sync can take a moment after a fresh install — if it doesn't appear, please contact us at the email above.
 
 **Q: How do the worlds work?**
-A: PathVision has 10 worlds — from Iron to Legend — each with 100 puzzle levels. The first two worlds, Iron and Bronze, are completely free. For every other world, level 1 is free to try, and the remaining levels are unlocked with a one-time purchase — either that single world, or every paid world at once with the all-worlds bundle.
+A: PathVision has 10 worlds — from Iron to Legend — each with 100 puzzle levels. The first 10 levels of the Iron world can be played without buying anything, and so can level 1 of every other world. The remaining levels of each world are unlocked with a one-time purchase — either that single world, or every paid world at once with the all-worlds bundle.
 
 **Q: What are solution credits?**
 A: A solution credit reveals the answer to a level you're stuck on. Revealing a solution unlocks that level's solution permanently, so you can replay it as often as you like. You start with one free credit, and more can be purchased in packs.
