@@ -1,14 +1,15 @@
 :root {
-  --bg: #f5f6fb;
-  --bg-accent: #eef0f8;
+  --bg: #f7f6f3;
+  --bg-accent: #eef3f1;
   --surface: #ffffff;
-  --ink: #1b2030;
-  --muted: #5b6478;
-  --line: #d8dce8;
-  --accent: #3d4fd8;
-  --accent-soft: #e8ebfb;
-  --shadow: 0 1px 2px rgba(27, 32, 48, 0.04), 0 12px 32px rgba(27, 32, 48, 0.06);
+  --ink: #1c2421;
+  --muted: #5a6862;
+  --line: #d8e0dc;
+  --accent: #0f6b5c;
+  --accent-soft: #e4f2ee;
+  --shadow: 0 1px 2px rgba(28, 36, 33, 0.04), 0 12px 32px rgba(28, 36, 33, 0.06);
   --radius: 16px;
+  --max: 42rem;
   --font: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
 }
@@ -31,8 +32,8 @@ body {
   font-size: 1.05rem;
   line-height: 1.65;
   background:
-    radial-gradient(ellipse 80% 50% at 10% -10%, rgba(61, 79, 216, 0.10), transparent 55%),
-    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(27, 32, 48, 0.05), transparent 50%),
+    radial-gradient(ellipse 80% 50% at 10% -10%, rgba(15, 107, 92, 0.08), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(28, 36, 33, 0.05), transparent 50%),
     linear-gradient(180deg, var(--bg-accent) 0%, var(--bg) 28%, var(--bg) 100%);
 }
 
@@ -43,7 +44,7 @@ a {
 }
 
 a:hover {
-  color: #2a38b0;
+  color: #0a5246;
 }
 
 .site-header {
@@ -51,8 +52,8 @@ a:hover {
   top: 0;
   z-index: 10;
   backdrop-filter: blur(14px);
-  background: rgba(245, 246, 251, 0.86);
-  border-bottom: 1px solid rgba(216, 220, 232, 0.85);
+  background: rgba(247, 246, 243, 0.86);
+  border-bottom: 1px solid rgba(216, 224, 220, 0.85);
 }
 
 .header-inner,
@@ -88,8 +89,8 @@ a:hover {
   width: 2rem;
   height: 2rem;
   border-radius: 0.55rem;
-  background: linear-gradient(145deg, #5a6cf0, #2d3cc0);
-  color: #f6f7ff;
+  background: linear-gradient(145deg, #14806e, #0b4f44);
+  color: #f4fffb;
   font-size: 0.85rem;
   font-weight: 700;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
@@ -128,7 +129,7 @@ a:hover {
 
 .hero h1 {
   margin: 0 0 0.75rem;
-  max-width: 18ch;
+  max-width: 16ch;
   font-family: var(--font);
   font-size: clamp(2.2rem, 5vw, 3.2rem);
   font-weight: 600;
@@ -179,21 +180,16 @@ a:hover {
   font-weight: 700;
 }
 
-.panel h3:first-of-type {
-  margin-top: 0.4rem;
-}
-
 .panel p,
 .panel li {
-  color: #2a3144;
+  color: #2a3531;
 }
 
 .panel p:first-of-type {
   margin-top: 0;
 }
 
-.panel ul,
-.panel ol {
+.panel ul {
   margin: 0.6rem 0 0;
   padding-left: 1.2rem;
 }
@@ -214,7 +210,7 @@ a:hover {
 }
 
 .email:hover {
-  background: #d9def8;
+  background: #d5ebe5;
 }
 
 .button {
@@ -223,14 +219,14 @@ a:hover {
   padding: 0.7rem 1.15rem;
   border-radius: 999px;
   background: var(--accent);
-  color: #f6f7ff;
+  color: #f4fffb;
   font-weight: 700;
   text-decoration: none;
 }
 
 .button:hover {
-  background: #2a38b0;
-  color: #f6f7ff;
+  background: #0a5246;
+  color: #f4fffb;
 }
 
 .faq details {
@@ -265,14 +261,8 @@ a:hover {
   content: "–";
 }
 
-.faq details p,
-.faq details ul,
-.faq details ol {
+.faq details p {
   margin: 0.65rem 0 0;
-  color: var(--muted);
-}
-
-.faq details li {
   color: var(--muted);
 }
 
@@ -297,7 +287,7 @@ a:hover {
 
 .card:hover {
   transform: translateY(-2px);
-  border-color: #b8c0e8;
+  border-color: #b9cfc7;
   color: inherit;
 }
 

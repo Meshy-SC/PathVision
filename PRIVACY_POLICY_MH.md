@@ -88,6 +88,9 @@ To keep your game going, the app stores the following in its private storage on 
 - The worlds you own, as last confirmed by Meta, so that they open without a connection
 - Your music and sound settings
 - The identifiers of the credit packs already delivered, so that a pack is never added twice
+- For the review prompt: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when; also how long you have played in all, because Meta asks for 10 minutes first
+
+**Review prompt.** After several levels won in a row, the app may ask Meta to show its own review prompt. What you enter there goes to Meta and is shown publicly there, under its rules.
 
 **Meta cloud backup.** If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored when you install PathVision again, on the same headset or another one. Meta runs that backup under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 

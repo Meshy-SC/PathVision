@@ -1,6 +1,6 @@
 # PathVision – Privacy Policy
 
-**Last updated: August 5, 2026**
+**Last updated: December 24, 2026**
 
 ## Overview
 
@@ -22,11 +22,15 @@ This data is synced across your Apple devices via **iCloud / CloudKit** if you a
 
 ### 2. Preferences
 
-Your settings — sound, music, haptics, high-contrast tokens, and the chosen token skin — are stored on your device and synced with iCloud Key-Value Storage so they follow you across devices.
+Your settings — sound, music and haptics — are stored on your device and synced with iCloud Key-Value Storage so they follow you across devices.
 
 ### 3. Purchases
 
 In-app purchases are processed entirely by Apple through the App Store. The App receives only the anonymous transaction records needed to unlock what you bought. **We never see or store your name, payment details, or Apple Account credentials.**
+
+### 4. Game Center Leaderboards
+
+PathVision has Game Center leaderboards: "All Worlds" and one for each world (Iron to Legend). When you are signed in to Game Center, the App sends your scores (10, 7 or 5 points per cleared level, by stars; your total, and each world's total) to Apple's Game Center, which shows them with your Game Center nickname to other players and your friends. Game Center is Apple's service and is covered by Apple's privacy policy. We do not receive your Game Center identity or your scores. You can sign out of Game Center, or hide your profile, in your device's Settings.
 
 ---
 
@@ -35,7 +39,7 @@ In-app purchases are processed entirely by Apple through the App Store. The App 
 - We do **not** collect your name, email address, or any other personal information.
 - We do **not** use third-party analytics, advertising SDKs, or tracking technologies.
 - We do **not** track you across apps or websites owned by other companies.
-- We do **not** share any data with third parties.
+- We do **not** share any data with third parties (your leaderboard scores go to Apple's Game Center only while you are signed in to it).
 - We do **not** collect location data.
 - We do **not** access your camera, microphone, photos, or contacts.
 - We do **not** display advertisements of any kind.
@@ -49,6 +53,8 @@ All game data is stored locally on your device and, if iCloud is enabled, synced
 
 You can delete all locally stored progress at any time from **Settings → Reset All Progress**. Deleting the App removes all local data; removing PathVision's data from iCloud is done through your device's iCloud settings.
 
+**Review prompt.** After several levels won in a row, the App may ask Apple to show its own review prompt. What you enter there goes to Apple and is shown publicly there, under its rules; the App never sees it. To choose the moment, the App keeps on your device only: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when.
+
 ---
 
 ## In-App Purchases
@@ -56,10 +62,22 @@ You can delete all locally stored progress at any time from **Settings → Reset
 PathVision offers optional one-time purchases:
 
 - **World unlocks** — unlock the rest of a world (the first 10 levels of the Iron world, and level 1 of every other world, are free to try).
-- **All-worlds bundle** — unlock every paid world at once.
+- **All-worlds bundle** — unlock every world at once.
 - **Solution credit packs** — consumable credits that reveal a level's solution.
 
 There are no subscriptions and no recurring charges. All purchases are handled by Apple; restore them at any time from **Settings → Restore Purchases**.
+
+---
+
+## Your Age Range (iPhone and iPad)
+
+Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts on iPhone or iPad, the App asks iOS whether such a law applies to you. Where none does, the App asks nothing more.
+
+- **What the App receives:** where a law applies, the App asks for your age range through Apple's Declared Age Range service. Depending on your Apple Account, iOS may first ask you, or a parent in your Family Sharing group, whether to share it. The App receives a range (such as under 13, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.
+- **How it is used:** for a player under 13, the leaderboards are off and the App never asks for a review. For everyone else, and when no range is shared, nothing changes.
+- **How long it is kept:** only in the App's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.
+
+Apple handles your age information under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ---
 
@@ -75,6 +93,8 @@ PathVision is designed to be safe for players of all ages, including young child
 
 We comply with the Children's Online Privacy Protection Act (COPPA) and applicable international children's privacy regulations. The App is rated 4+ on the App Store.
 
+Where iOS tells the App that a player is under 13, the leaderboards and the review prompt are off (see "Your Age Range").
+
 ---
 
 ## Third-Party Services
@@ -85,6 +105,7 @@ The App uses the following Apple-provided frameworks, each governed by Apple's o
 |---|---|
 | iCloud / CloudKit | Sync game progress and purchases across your devices |
 | StoreKit | Process in-app purchases |
+| Game Center | Leaderboards (your scores, shown with your Game Center nickname) |
 
 PathVision includes no third-party SDKs whatsoever. For more information, please refer to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
