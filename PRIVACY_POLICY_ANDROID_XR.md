@@ -2,7 +2,7 @@
 
 - **App:** PathVision (on Google Play, for Android phones, tablets and Android XR devices)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 24, 2026
+- **Last updated:** December 31, 2026
 
 ---
 
@@ -32,7 +32,7 @@ This policy covers PathVision on Android phones and tablets and on Android XR de
 
 ### 2.1 Your PathVision purchases (Google Play)
 
-PathVision has ten worlds of 100 levels. The first 10 levels of the Iron world and level 1 of every other world are free. In the app you can buy:
+PathVision has ten worlds of 100 levels. The first 10 levels of the Meadow world and level 1 of every other world are free. In the app you can buy:
 
 - **World unlocks** (one-time purchases): each of the ten worlds, or all of them at once with the All Worlds Bundle.
 - **Solution credits** (packs of 1, 5, 10 or 25): one credit draws the shortest solution of one level, and drawing that level's solution again is then free. New players get one credit for free. Credits can be used inside the game only. They have no value outside it and can never be exchanged for money.
@@ -49,15 +49,15 @@ The app talks to Google Play through the Google Play Billing library, which is G
 
 On a phone or tablet, the app receives where you touch and drag on its screen, so that you can draw paths and press buttons.
 
-On an Android XR headset, PathVision is a window in your space, and a level's cube stands in the room in front of you. Android XR turns where you look and pinch (or point with your hand or a controller) into taps, as on a touch screen: the app only receives where on its window or on the cube you point, press and drag, for the same purposes. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.
+On an Android XR headset, PathVision is a window in your space. Android XR turns where you look and pinch (or point with your hand or a controller) into taps, as on a touch screen: the app only receives where on its window you point, press and drag, for the same purposes. A level opens with its cube standing in your room (the window button changes to the window): there Android XR gives the app the line you point along and tells it when you pinch or press, so that you can draw on the cube and turn it. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.
 
 On every device, this is used on the spot and is never saved or sent.
 
 ### 2.3 Leaderboards (Google Play Games)
 
-PathVision has eleven leaderboards: **All Worlds** (your total score) and one for each world, from **Iron World** to **Legend World** (your score in that world). Your score is the one the game shows: 10 points for a level solved with three stars, 7 with two and 5 with one.
+PathVision has eleven leaderboards: **All Worlds** (your total score) and one for each world, from **Meadow World** to **Galaxy World** (your score in that world). Your score is the one the game shows: 10 points for a level solved with three stars, 7 with two and 5 with one.
 
-- **Signing in:** the leaderboards use your **Google Play Games profile**. Android signs you in automatically if you already use Play Games; otherwise Google offers to create a profile when you open the leaderboards (the trophy button in the level browser). You can play without signing in: your scores then stay on your device.
+- **Signing in:** the leaderboards use your **Google Play Games profile**. Android signs you in automatically if you already use Play Games; otherwise Google offers to create a profile when you open the leaderboards (the trophy button in the main menu). You can play without signing in: your scores then stay on your device.
 - **What is sent:** while you are signed in, when you solve a level and when the app starts, the app sends your total score and your world scores to Google through the Google Play Games Services library, which is Google's code inside the app. Google keeps your best score on each board under your Play Games player ID.
 - **What other players see:** your scores with your Play Games profile name and picture, on PathVision's leaderboards in Google's Play Games screens, according to your Play Games profile's visibility settings.
 - **On your device:** the app does not save the leaderboards or other players' names.
@@ -89,7 +89,7 @@ To keep your game going, the app saves the following in its private storage on y
 - Your solution credits, and the levels whose solution you unlocked with them
 - The worlds your Google account owns, as last confirmed by Google Play, so that they open without a connection
 - The references of the credit packs already delivered, so that a pack is never added twice
-- Your music and sound settings
+- Your settings for music, sounds and, on phones, vibration
 - For the review prompt: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when
 
 **Review prompt.** After several levels won in a row, the app may ask Google Play to show its own review prompt. What you enter there goes to Google Play and is shown publicly there, under its rules; the app never sees it.
@@ -183,6 +183,7 @@ The game itself plays offline and opens no network connection of its own. The ap
 ## 10. System Permissions
 
 - **Google Play billing (`com.android.vending.BILLING`), Internet (`INTERNET`) and network state (`ACCESS_NETWORK_STATE`):** added by the Google Play Billing and Google Play Games Services libraries, used only for purchases, the leaderboards and the age range with Google Play.
+- **Vibration (`VIBRATE`):** lets the game vibrate on phones, for example when you join a pair. You can switch it off in Settings.
 
 PathVision does not request access to the camera, microphone, location, contacts, files outside its own storage, or any advertising identifier.
 
