@@ -25,7 +25,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <ul>
 <li><strong>App:</strong> PathVision (on the Meta Horizon Store)</li>
 <li><strong>Publisher:</strong> Meshy (Ahmed Dalhi)</li>
-<li><strong>Last updated:</strong> December 24, 2026</li>
+<li><strong>Last updated:</strong> December 31, 2026</li>
 </ul>
 <hr />
 <h2>Summary</h2>
@@ -68,16 +68,17 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <h3>2.3 Ownership check (entitlement)</h3>
 <p>When the app starts, it asks Meta Horizon OS whether your Meta account is entitled to PathVision. It gets back a yes or no answer, which is used only for this check.</p>
 <h3>2.4 Leaderboards (Meta "User profile" and "Friends" features)</h3>
-<p>PathVision has eleven leaderboards: <strong>All Worlds</strong> (your total score) and one for each world, from <strong>Iron World</strong> to <strong>Legend World</strong> (your score in that world). Your score is the one the game shows: 10 points for a level solved with three stars, 7 with two and 5 with one.</p>
+<p>PathVision has eleven leaderboards: <strong>All Worlds</strong> (your total score) and one for each world, from <strong>Meadow World</strong> to <strong>Galaxy World</strong> (your score in that world). Your score is the one the game shows: 10 points for a level solved with three stars, 7 with two and 5 with one.</p>
 <ul>
 <li><strong>What is sent:</strong> when you solve a level, and when the app starts, PathVision sends your total score and your world scores to Meta's leaderboards through the Meta Horizon Platform SDK, under your Meta account. Meta keeps your best score on each board.</li>
-<li><strong>What other players see:</strong> your <strong>Meta username</strong> and your scores, on PathVision's leaderboards: in the app (the trophy button in the level browser), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play PathVision when you pass their score, and notify you when they pass yours.</li>
+<li><strong>What other players see:</strong> your <strong>Meta username</strong> and your scores, on PathVision's leaderboards: in the app (the trophy button in the main menu), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play PathVision when you pass their score, and notify you when they pass yours.</li>
 <li><strong>Your Meta username (User profile):</strong> when you open the leaderboards, the app receives from Meta the usernames of the players on them, yours included, to show them next to the scores. It does not use your profile photo.</li>
 <li><strong>Your Meta friends (Friends):</strong> when you choose <strong>Friends</strong> on a leaderboard, the app asks Meta for the board filtered to your Meta friends who also play PathVision. The app receives only those friends' usernames and scores, never your full friends list.</li>
 <li><strong>What it is used for:</strong> only to show the leaderboards. The usernames, scores and friends that the app receives are shown on the screen and are not saved by the app.</li>
 </ul>
 <h3>2.5 Controllers and hands</h3>
-<p>PathVision is a window (a "panel") in your headset. Meta Horizon OS turns your controller or hand pointer into taps on that window, as on a touch screen: the app only receives where on its window you point, press and drag, so that you can draw paths and press buttons. This input is used only while you play.</p>
+<p>The menus of PathVision are a window (a "panel") in your headset. Meta Horizon OS turns your controller or hand pointer into taps on that window, as on a touch screen: the app only receives where on its window you point, press and drag, so that you can draw paths and press buttons. This input is used only while you play.</p>
+<p>A level opens with its cube standing in your room (the window button changes to the window). There the app itself follows your controllers, or your hands if <strong>hand tracking</strong> is on in your headset's settings: where they point, and whether you pull the trigger or pinch. It also reads where the headset is and which way it faces, to stand the cube in front of you. It uses this only at that moment, to show the pointer and to let you draw on the cube and turn it. Nothing about your hands, your movements or your room is saved or sent. You see your room through the headset's passthrough, which Meta Horizon OS draws.</p>
 <h3>2.6 Emails you send us</h3>
 <p>If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.</p>
 <hr />
@@ -177,8 +178,9 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <h2>10. System Permissions</h2>
 <ul>
 <li><strong>Internet (<code>INTERNET</code>):</strong> used only by the Meta Horizon Platform SDK, to reach Meta for purchases, the leaderboards and the ownership check.</li>
+<li><strong>Hand tracking (<code>HAND_TRACKING</code>):</strong> used only while a level's cube stands in your room, so that you can point and pinch with bare hands (section 2.5). Meta Horizon OS grants it with the installation. If you turn hand tracking off in your headset's settings, you play with the controllers.</li>
 </ul>
-<p>This is the only permission PathVision requests.</p>
+<p>These are the only permissions PathVision requests.</p>
 <hr />
 <h2>11. Third Parties, Advertising and Sharing</h2>
 <p>PathVision contains <strong>no advertising, analytics or tracking code</strong>. Your data is never sold, rented or shared for advertising. The only other party involved is Meta, which runs Meta Horizon OS, the Meta Horizon Store and the platform features described in section 2.</p>
